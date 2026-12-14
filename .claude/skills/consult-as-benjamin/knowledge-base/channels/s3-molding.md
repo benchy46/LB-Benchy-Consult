@@ -11,6 +11,9 @@
 - **[2026-10-05] File-naming rule that pairs STEP to PDF.** "<!channel> for BOTH .step files and .pdf files, please name them like this. [SKU-XXXX-XX] Part Name REV0X Example: [SKN-0155-X1] Facade Panel REV01. This helps us and suppliers know what step file corresponds to what drawing, since it can quickly get confusing. We will go through the exact upload process soon. but just prep the drawing and step files first." Rule, worked example, reason (the supplier's confusion), and an explicit "prep now, process later" so nobody waits.
 - **[2026-10-06] Natural colour for invisible internal parts, stated with its manufacturing reason.** "<!channel> for internal mounts that won't be visible AT ALL to the user, please put natural colour. This allows us to know that these parts are flexible to mold with items of other colours." A CMF convention that encodes a moulding-flexibility signal in the drawing.
 - **[2026-10-06] CAD colour code for textured surfaces, extended within half an hour.** "<!channel> for any textured surface we are using BLUE and PINK AND GREEN to colour our surfaces, apart from GREY. Do colour your surface accordingly thanks!" then "ADDED Green" — corrected in the open, in the same thread, with no explanation.
+- **[2026-10-13] Set mould-mod and software deadlines from build size.** "If the PV builds remain at 6 then it's lower risk since only about 1 day is needed to produce 6. This will buy us more time, so roughly 9 Nov confirm mold mods should be safe enough, with a week buffer." And: "This will also be the hard hard limit for software side to confirm confirm their ceiling RGB changes. If they can leave it at the HMI or they die die want it at the crown. 2 Nov should be their deadline, so we have enough time to make changes if needed."
+- **[2026-11-11] Released the DV main brush to PV because supplier DFM cannot touch function:** "this part's DFM will not affect functionality as long as external dimensions are followed as per the drawing. Basically we are ok to release DV's version for PV." On 11-19 the moulding waited on the supplier confirming a post-processed hair-cutting groove.
+- **[2026-11-13] STEP export standard for SW 2026:** "make sure your options - Export appearances are checked … You can double check in the PLM cad viewer if you cad has the colours that you intent to show."
 
 ## Notable Exchanges
 - No replies to his broadcasts were captured in the window apart from the ack request; the channel is used as a one-way standards feed.
@@ -26,3 +29,5 @@
 
 ## Coverage note
 **Partial.** Built 2026-10-12 from Benjamin Chay's seven messages in this channel between 2026-09-25 and 2026-10-06 (his posts only; the wider channel history was not swept).
+
+**[2026-12-14 refresh]** Added his 6 messages 2026-10-13 → 12-04.

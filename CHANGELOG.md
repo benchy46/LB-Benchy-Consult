@@ -5,6 +5,45 @@ entry corresponds to exactly one commit, so any week's interpretation can be
 reverted in isolation with `git revert`. Empty windows are deliberately not
 recorded here — `logs/` is the record that the job fired.
 
+## 2026-12-14 — window 2026-10-12 to 2026-12-13
+
+- **Messages reviewed:** 279 of his across 25 channels, searched from 2026-10-10
+  (watermark minus one day) and paged to "End of results." The three 2026-10-11
+  hits (`#hardware-ai-integrations`) were already captured last run, so ~276 are
+  new. About 110 are in `#hardware-ai-integrations`. Full threads read: the SKU-master /
+  X→A thread (`hardware-ai-integrations`, 10-27), the rollout and backlog-review
+  thread (`mech-leads`, 10-28/29), the supplier-capability thread
+  (`s3-scm-tooling-discussion`, 12-02) and the company-wide ECDB mandate (`mech-leads`,
+  12-06, no replies). **Reviewed but deliberately not filed:**
+  `#s3-dv-build-travel-planning` (travel logistics), `#r5-memes-internal` (banter),
+  `#finance_rnd` (a payment request, out of scope), and one-word replies in
+  `#educating-the-british-bloke` and `#ai-mech-tools`.
+- **Channels updated:** `hardware-ai-integrations`, `mech-leads`,
+  `s3-mech-architecture`, `s3-development`, `s3-molding`, `s3-scm-tooling-discussion`,
+  `internal_product_mech`, `s3-mech-cad-changelog` (ten PV rollups),
+  `r5-mech-architecture`, `r5-trials-support`, `s3-sensor-config-group`,
+  `s3-chassis-and-brush-assemblies`, `s3-product-innovation-ip`, `s3-npi-channel`
+  (Slack renamed it `#s3-npi`, same ID C0BJEELJJRG).
+- **New channels added:** `r5-taskforce-vacuum-motor`, `s3-validation`,
+  `s3-trial-and-deployment-support`, `s3-user-manual`, `plm-trial-suzhou`,
+  `s3-cm-eng` (all thin).
+- **Principles changed:**
+  - EVOLVES §4: "learn by doing, not mandates" marked *(through 2026-10)*. *(From
+    2026-12-06)* he mandates company-wide ECDB entry for every new electrical
+    component, ships it with the datasheet-to-component MCP, and orders the rollout
+    by readiness after running it himself (10-28, 12-06, 12-07).
+  - NEW §2: a release gate stays a gate. The shortcut is a named "approve with
+    backlog review" state with a visible banner, and status labels must match
+    reality ("don't lie to ourselves", 10-27; 10-29; 11-19; 12-08).
+  - REFINES §1: inference from existing signals needs a clear margin; he refused
+    hose-detached detection on false-positive grounds (11-26 / 11-30) while
+    proposing acoustic rain detection on the existing IPC mic input (10-14).
+  - REFINES §5: wants engineering sign-off on supplier selection after a weaker
+    moulder cost R&D DFM time; sourcing and price stay with SCM (12-02).
+- **Consult skill changed:** yes. §5 register gained two bullets: release gates
+  with a backlog-review state and honest labels, and practice-then-mandate tool
+  adoption.
+
 ## 2026-10-12 — window 2026-09-21 to 2026-10-11
 
 - **Messages reviewed:** ~198 of his across 16 channels/threads, searched from

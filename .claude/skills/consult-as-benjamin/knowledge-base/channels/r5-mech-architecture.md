@@ -16,6 +16,7 @@
 - **Material change is not a drop-in until castability is confirmed** — "will meed to check if the design can be casted with the new material." — 2026-07-08
 - **MOQ is the binding constraint on material choice, independent of which alloy** — "MOQ is 2 ton regardless. of ADC 3 or YL104 material. They suggested to ship the sample block of the material" / "ya, but still have the MOQ issue when wanting to buy, I just asked for quote" — 2026-07-22
 - **Competitive benchmarking by number** — "Gaussium scub 50 is 30L btw, ours is 47L" — 2026-05-13
+- **[2026-10-21] Pointed a detection question at an existing signal:** "Vacuum over/under pressure, correctly calibrated should detect this." (10-12: confirmed he had photographed returned parts and put a tested unit back on Daniel Tan's table.)
 
 ## Notable Exchanges
 
@@ -38,3 +39,5 @@
 
 ## Coverage note
 **Partial.** Built 2026-08-10 from a targeted search of Benjamin's own messages in this channel (most recent 20, spanning 2026-05-13 → 2026-07-31) plus full thread reads of the 2026-07-31 water-flow thread and the 2026-06-22 ball-valve message. Earlier history and non-Benjamin channel context were **not** swept — a further page of his messages exists beyond 2026-05-13 and has not been read. Treat this file as a solid sample of his voice here, not an exhaustive extract.
+
+**[2026-12-14 refresh]** Added his 3 messages 2026-10-12 → 10-21.

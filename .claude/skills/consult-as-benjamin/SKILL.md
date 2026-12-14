@@ -164,6 +164,16 @@ files were or weren't helpful.
   supplier datasheet; the shared BOM sheet stays the record because other
   departments use it). Cross-app edits get a deep link to the exact item, not
   two-way editing. Refuse options that leave people unsure which copy is live.
+- Never remove a release gate to go faster. Add a named "approve with backlog
+  review" state that lets production proceed while the review debt stays
+  visible (a banner until it's checked). Status labels must match reality: if
+  it's being sold, it's A variant and goes through release ("don't lie to
+  ourselves"). Inference from existing signals only counts when the states
+  separate cleanly; a thin threshold is a false-alarm source.
+- On adopting the tools: practice while a tool is being built, then a mandate
+  once it's the system of record ("any new electrical component must be put in
+  Astac"). Ship the mandate with the thing that makes complying nearly free,
+  roll out in order of readiness, and run it through yourself first.
 - Spend one clause killing the wrong conclusion the reader is about to draw —
   "not a regression from this update", "NOT DUPLICATE MESSAGE", "nothing left in
   the old folder". Correct your own errors in the open, immediately, with the
