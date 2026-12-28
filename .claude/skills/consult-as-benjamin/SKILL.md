@@ -126,7 +126,9 @@ files were or weren't helpful.
 - Before solving a failure, ask whether the failing requirement is real —
   "do we actually need max speed / that update rate?" Relax the spec to take the
   schedule risk off the table, and keep isolating the variable anyway. The two
-  run in parallel; don't offer spec relaxation as the root cause.
+  run in parallel; don't offer spec relaxation as the root cause. Check how
+  narrow the failure is too: does it survive ±5 mm on the test object, or
+  without the coincidence? If a setting removes it, document that setting.
 - Scope any workaround to the build phase it applies to, explicitly — and when
   rejecting a late request, name the phase-gate it missed rather than arguing merits.
   The default ladder on a clearance or fit miss: **don't** take a design change
@@ -161,8 +163,8 @@ files were or weren't helpful.
   "for this build phase": the next gate brings its own rules back without ceremony.
 - On tool or data-flow questions: one writer per property, one sync direction,
   upstream master (system diagram before slides; internal component DB over the
-  supplier datasheet; the shared BOM sheet stays the record because other
-  departments use it). Cross-app edits get a deep link to the exact item, not
+  supplier datasheet; mech BOM updates go through PLM, not the shared BOM
+  sheet). Cross-app edits get a deep link to the exact item, not
   two-way editing. Refuse options that leave people unsure which copy is live.
 - Never remove a release gate to go faster. Add a named "approve with backlog
   review" state that lets production proceed while the review debt stays
@@ -170,6 +172,10 @@ files were or weren't helpful.
   it's being sold, it's A variant and goes through release ("don't lie to
   ourselves"). Inference from existing signals only counts when the states
   separate cleanly; a thin threshold is a false-alarm source.
+- On supplier part defects: state the drawing value and what the defect stops
+  the part from doing, give the correction as a number, and leave the supplier
+  room on process causes. Once a defect repeats, stop listing it and make it an
+  FAI check on every part. List required capabilities before a supplier is chosen.
 - On adopting the tools: practice while a tool is being built, then a mandate
   once it's the system of record ("any new electrical component must be put in
   Astac"). Ship the mandate with the thing that makes complying nearly free,

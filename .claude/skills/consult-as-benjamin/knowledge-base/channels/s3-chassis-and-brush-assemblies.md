@@ -15,6 +15,8 @@ Benjamin's design fingerprint is also visible indirectly: Darrion Poon reference
   - The dust-ingress clause is the tell that this is a considered hack rather than a shrug: post-processing a hole in a sealed body creates a new failure mode, and he closes it in the same breath he opens it. Compare the 2026-08-03 ground-clearance exchange in this channel, where he had no fix and said so with a joke; here he has one and it is fully specified. — [source](https://lionsbot.slack.com/archives/C0B21N5NMFB/p1788516840138749?thread_ts=1788507544.361539&cid=C0B21N5NMFB)
 - **[2026-11-23] Main brush hair-cutting groove sent to the supplier for confirmation** ("They will modify the 3d and send it tomorrow"); see `s3-validation.md` for the tuft-removal simulation behind it.
 
+- **[2026-12-21] Redirected a measurement request to the person on site.** Asked by Darrion Poon to measure parts awaiting confirmation before mass production: "Can you text in the group and let Anson know? I'm not at cm side." — [source](https://lionsbot.slack.com/archives/C0B21N5NMFB/p1797841718763999?thread_ts=1797817395.648219&cid=C0B21N5NMFB)
+
 ## Notable Exchanges
 None of Benjamin's messages here anchor extended threads — both are short, direct coordination asks typical of his terse style seen elsewhere (compare #s3-handlebar). The channel's substantive technical debate (sealing strategy, scoop ground clearance, brush motor positioning, static buildup mitigation) is carried by Darrion Poon, Ayman Khan, Jack Dyer, and Debbie Della Rosa — useful context but not Benjamin's voice.
 
@@ -34,3 +36,5 @@ None of Benjamin's messages here anchor extended threads — both are short, dir
 Full channel history read from channel creation (2026-05-05) to 2026-07-02, confirmed no further pagination at that time. **Extended 2026-08-10** with the 2026-08-03 ground-clearance exchange, and **2026-09-07** with the 2026-09-04 side-brush-motor clearance thread. Substantial channel volume, but Benjamin's own direct posting here is sparse — most of his S3 chassis/brush design work appears to surface in #s3-mech-architecture and #s3-handlebar instead.
 
 **[2026-12-14 refresh]** Added his 2 messages of 2026-11-23.
+
+**[2026-12-28 refresh]** Added his 1 message of 2026-12-21.

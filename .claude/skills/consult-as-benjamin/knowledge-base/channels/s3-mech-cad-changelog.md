@@ -49,6 +49,8 @@ Two related notes on the channel's own machinery. The **auto-posting is opt-in p
 Two things are worth reading off this run. **The diagnosis gets more precise every time he reports the same failure** — "virtual/in-context components present" (08-26) → "~50 legacy virtual/imported components … dead Temp\swx paths" (08-29) → "57 of 634 …" with every offending package named (09-13). A recurring failure does not become boilerplate in his hands; each restatement carries new work. **And he has nevertheless stopped treating it as a blocker.** On 09-09 he called it a "known chronic issue on this master" and declared the parasolid the travelling deliverable; by 09-11 the parasolid is "the **accepted** deliverable." The fix still sits with the subsystem owners (making virtual components external in their source subassemblies) and he has not escalated it — five consecutive builds shipped around it instead. Read as the same triage he applies to late parts: distinguish the defect from the thing it actually blocks, and if it blocks nothing that ships, route around it and keep publishing the diagnosis.
 
 
+**[2026-12-28 refresh] Two PV rollups on 2026-12-14.** PV_261214 (11:29) updated Crown, Ebox, Front Visor, HMI, Side Brush and Main Body. PV_261214_I (16:31) lists only the difference: "Updated since _261214: Battery Frame (Battery Main Frame ASM_261214), Tank/Body + Bumper (Main Body ASM 261214.zip re-uploaded 14:49)." Same Stage 6 M: drive paths. — [source](https://lionsbot.slack.com/archives/C0B3E13N58V/p1797218963569279), [source](https://lionsbot.slack.com/archives/C0B3E13N58V/p1797237069239569)
+
 ## Notable Exchanges
 None involving Benjamin directly (aside from Jack Dyer once addressing him in a chassis-CAD update note on 2026-06-22: "it should address the side panel requests you made" — this is Jack's statement about incorporating Benjamin's earlier request, not Benjamin's own words).
 
@@ -66,3 +68,5 @@ None involving Benjamin directly (aside from Jack Dyer once addressing him in a 
 Full channel history read (created 2026-05-13, channel is a single-page dump of 100 messages spanning 2026-05-13 to 2026-07-24); confirmed no further pagination. **Extended 2026-08-10** with his two Stage-5/DV rollups (2026-07-29, 2026-08-03), and **again 2026-08-17** with two more (both 2026-08-11). The channel is dominated by non-Benjamin, bot-generated per-subassembly changelog notices (Chassis, Subframe, Ebox, Side Brush, Handlebar, Hopper, etc.) from a Notion "Subassembly Version Tracker" integration; only 3 substantive (bot-authored-on-his-behalf) messages and 1 join notice belong to Benjamin. **Extended 2026-09-07** with the 2026-09-03 assembly-ownership post — his first hand-typed substantive message here — and **2026-09-14** with three further rollups (09-09, 09-11, 09-13) plus his 09-09 self-correction.
 
 **[2026-12-14 refresh]** Added the ten rollups (2026-10-12 → 12-09).
+
+**[2026-12-28 refresh]** Added the two rollups of 2026-12-14.

@@ -42,6 +42,11 @@
 - **[2026-11-25] Wire promotion lives in Loom** "since all info is in loom"; "The current "promote" is uprev then request for approval."
 - **[2026-12-10] Proposed retiring a double source of truth.** "as much as we always put a component wiring in the wiring slides, i feel now actually no need, since bom links directly to ecdb and loom, which defines the wires of the component. so putting it in loom wiring slides seem like double source of truth."
 - **[2026-12-11] Renamed the tools to remove ambiguity.** "I'm changing ecdb name to Astac … because ppl confused with components in plm and components in ecdb"; "System wiring diagram name will be changed to ANLET. ( Astec, Nexus, Loom ) nET."
+- **[2026-12-14] The Google Sheet stops being where mech edits the BOM.** Announced in `s3-mech-architecture.md`: mech-team BOM updates go through PLM. Read this next to the 2026-09-26 and 10-10 entries above.
+- **[2026-12-16] Container load planner: made the clearance a parameter.** Lucas relayed that packing needs 100 mm clearance in all directions. Benjamin: "I mean you can add that 100mm as an adjustable value, defaulting to 100." — [source](https://lionsbot.slack.com/archives/C0C2VNEF0EM/p1797422792622119)
+- **[2026-12-16] Decided to merge the Loom and NEXUS sign-ins into the hub, over a peer's objection.** "i'll be combining the sign im accounts for loom and nexus into the hardware tools hub, so easier for porting. Then i will repurpose the ehub slack bot to be the general message bot from our entire system." Pradeep Kumar argued it would be redone at porting and to save the tokens. Benjamin: "I dont bother about wasting tokens anymore LOL i'm tracking token efficiency anyways" and "Cause permissions itself is hard to manage from the main hub if it isnt the case." Pradeep restated the objection the next morning and closed with "your call." — [source](https://lionsbot.slack.com/archives/C0C2VNEF0EM/p1797426785723549), [source](https://lionsbot.slack.com/archives/C0C2VNEF0EM/p1797427919161399)
+- **[2026-12-18] Asked who owns the materials database.** "for compliance side, materials should also be under your side? I think we discussed this before but i forgot" / "or we can have it in plm side?" Pradeep: it should sit where everyone can see it, not in the compliance space. Benjamin: "Sure, but you still need to reference the materials database from your side right." One shared database that other tools reference. — [source](https://lionsbot.slack.com/archives/C0C2VNEF0EM/p1797588943383359)
+- **[2026-12-23] Posted a RAAD Lab progress update (17–23 Dec)**, opening with its status: "all local, nothing live yet except the MOCS wire panel." Covers 3D-modelled robots, automatic harness routing, generated A3 drawings, a design guide and a MISUMI part library, with unfinished work marked as running and "3 wrong figures corrected" stated. Signed "Sent using @ak_Claude", so the wording is AI-assisted. — [source](https://lionsbot.slack.com/archives/C0C2VNEF0EM/p1798000369110909)
 
 ## Notable Exchanges
 - The channel opened with Benjamin, Lucas and Pradeep Kumar joining within seconds of each other, then four messages from Benjamin in ~35 minutes establishing purpose, minutes location, docs convention and the integration handshake. No replies captured in the window.
@@ -52,6 +57,7 @@
 - **[2026-10-11] Datasheet gaps still block the platform.** "i need the IPC datasheet but i cant find it. Also the speaker board datasheet i cant find it" — the component-ID entry bar he set on 09-25 depends on documents the team does not centrally hold.
 - **[2026-12-14 refresh]** Release notes now come in a fixed format he posts himself: "Hardware tools update · 3 Oct – 13 Oct" with per-tool bullets (10-13, 10-15, 10-16), later single-feature notes headed "Loom: … (live on loom.lionsbot.app)" (11-23). Adding two engineers to the channel, he lowered their reply cost explicitly: "FYI only, no need to reply, but we will post updates here for the softwares" (11-23).
 - **[2026-12-14 refresh]** Builder's exuberance continues in this channel only: "Bam it just works" (10-14); "Sys diag is on steriods" (`mech-leads.md`, 10-12).
+- **[2026-12-22]** Bryan Tan asked whether he had reviewed the S3 ANLET V3 yet: "Not yet sir, settling some other critical stuff." He was at the moulding supplier that week.
 
 ## Recurring Themes / Principles Observed
 - **Every new activity gets a named container immediately** — a channel, a Notion database, a link in the first message. He does not let a workstream run out of ad-hoc threads.
@@ -74,3 +80,5 @@
 - Altium `.PcbDoc` import change note (2026-09-29), detach-wire change note in the Feature Request/Bug Fix list (2026-09-28).
 
 **[2026-12-14 refresh]** Read all ~110 of his messages from 2026-10-12 → 12-11 (concise search form) plus the full 2026-10-27 SKU-master thread.
+
+**[2026-12-28 refresh]** Read his 10 messages 2026-12-15 → 12-23 and the channel traffic around them.

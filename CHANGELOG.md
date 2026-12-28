@@ -5,6 +5,35 @@ entry corresponds to exactly one commit, so any week's interpretation can be
 reverted in isolation with `git revert`. Empty windows are deliberately not
 recorded here — `logs/` is the record that the job fired.
 
+## 2026-12-28 — window 2026-12-14 to 2026-12-23
+
+- **Messages reviewed:** 69 of his across 9 channels, searched from 2026-12-12
+  (watermark minus one day) and paged to "End of results." One (2026-12-13,
+  `#s3-trial-and-deployment-support`) was already captured, so 68 are new; 42 are
+  in `#p2-im-report`. Every thread he replied in was read in full.
+- **Channels updated:** `s3-mech-architecture`, `s3-validation`,
+  `s3-trial-and-deployment-support`, `s3-scm-tooling-discussion`,
+  `hardware-ai-integrations`, `s3-chassis-and-brush-assemblies`,
+  `s3-mech-cad-changelog`.
+- **New channels added:** `p2-im-report` (moderate; his FOT defect log at the
+  injection moulder), `random` (one message).
+- **Principles changed:**
+  - EVOLVES §7: mech-team BOM updates go through PLM, not the Google Sheet
+    (explicit instruction, 2026-12-14). The sheet's status for other departments
+    is not stated.
+  - NEW §5: writes supplier defects against the drawing and the part's function,
+    and turns a repeated defect into an FAI check (2026-12-21 → 12-23).
+  - REFINES §1: tests how narrow a failure is before treating it as a design
+    problem (2026-12-15).
+  - REFINES §5: the engineering check on supplier selection is now a capability
+    list sent before the supplier is chosen (2026-12-18).
+  - Not promoted (single instance, channel files only): AI connectors are only
+    useful if they can edit, with a person doing the final submit (`random`,
+    12-17); order more spares for DV builds (12-23).
+  - No reference-standard contradictions found.
+- **Consult skill changed:** yes. §5 register: BOM clause corrected to PLM, a
+  failure-narrowness check added, and one new bullet on supplier part defects.
+
 ## 2026-12-14 — window 2026-10-12 to 2026-12-13
 
 - **Messages reviewed:** 279 of his across 25 channels, searched from 2026-10-10
