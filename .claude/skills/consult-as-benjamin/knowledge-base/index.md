@@ -1,5 +1,8 @@
 # LionsBot Benjamin-Consult Knowledge Base — Index
 
+**Contents:** What this is · Directory structure · IMPORTANT: name collision · Channel-by-channel substantiveness ·
+Known gaps and limitations
+
 ## What this is
 
 This knowledge base was built to let Claude "consult like Benjamin" — i.e. reason about engineering, ops, and design decisions the way Chay Wai Peng Benjamin ("Benjamin Chay," Slack user ID `U01BJHTFR70`, benjamin@lionsbot.com) actually does, based on his real, recorded judgment calls rather than a generic persona.

@@ -1,5 +1,8 @@
 # LB-Benchy-Consult
 
+**Contents:** Structure · How the consult skill behaves · The weekly refresh · Adding another person · Scope
+guarantees
+
 Uses the principles of Ben Chay's experience in LB for consulting various
 design/company/department/timeline decisions.
 

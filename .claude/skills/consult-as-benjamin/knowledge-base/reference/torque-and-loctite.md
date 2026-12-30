@@ -1,5 +1,7 @@
 # Standard Torque Values and Guidelines — team standard
 
+**Contents:** Torque wrench standards · Notation · Electrical components · General rules
+
 **Source:** Notion, "Standard Torque Values and Guidelines"
 (`https://app.notion.com/p/176ca9552bd880bda956e62fdd267ff0`), under
 Homepage → Mechanical Knowledge Wiki. Retrieved 2026-07-27; page content as of

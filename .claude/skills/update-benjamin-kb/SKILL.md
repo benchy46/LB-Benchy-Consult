@@ -17,6 +17,17 @@ Paths:
 Benjamin Chay's Slack user ID is `U01BJHTFR70`. That ID — never a name string —
 is the only reliable way to identify him.
 
+## Every time
+
+1. Channels only, never DMs (Hard guardrails).
+2. Never fabricate: what you did not read does not go in (Hard guardrails).
+3. Identify Benjamin by Slack user ID `U01BJHTFR70`, never a name string (Update the Benjamin knowledge base, Hard guardrails).
+4. Filter out financial, HR-sensitive and third-party personal material (Hard guardrails).
+5. Never delete existing evidence, and never write to `knowledge-base/reference/` (Hard guardrails).
+6. On an empty window write no changelog entry, make no commit and leave `STATE.json` alone (6. Record and commit).
+7. Set the watermark to the date of the newest message actually processed, not today (6. Record and commit).
+8. If Slack is unavailable, do not advance the watermark, commit or write a changelog entry, and say why (Failure behaviour).
+
 ## Hard guardrails (violating any of these corrupts the knowledge base)
 
 1. **Channels only, never DMs.** Every search MUST pass

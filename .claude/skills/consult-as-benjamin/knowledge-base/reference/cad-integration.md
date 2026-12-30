@@ -1,5 +1,12 @@
 # CAD Integration for LionsBot — team standard
 
+**Contents:** CAD origin and coordinate system · File management and version control · File sharing and integration
+workflow · Subsystem organization · Part metadata and properties · Fastener and component standards · Cables, wires
+and flexible components · Static discharge and grounding · Rotomould tolerances and mounting practice · Design
+standards and best practice · CAD accuracy and component modelling · Design review and quality control · Manufacturing
+considerations and optimisation · SolidWorks performance optimisation · Open action items (as of the 2026-04-30
+meeting)
+
 **Source:** Notion, "🚧 CAD INTEGRATION for Lionsbot"
 (`https://app.notion.com/p/352ca9552bd880a68982cb0b164bf0b2`), under
 Homepage → Mechanical Knowledge Wiki. Retrieved 2026-07-26; page content as of

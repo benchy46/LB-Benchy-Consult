@@ -1,4 +1,8 @@
 # #s3-mech-architecture
+
+**Contents:** Decisions & Reasoning (Benjamin) · Notable Exchanges · Recurring Themes / Principles Observed ·
+Referenced Files (not content-readable) · Coverage note
+
 **Slack channel ID:** C0AAGTENGJK
 **Purpose:** The main, highest-volume working channel for the S3 mechanical/design engineering team — created 2026-01-26 "purely for mechanical/design team developments towards S3." Covers architecture-level decisions, BOM/procurement management, design-review scheduling, build coordination (CSTR/ASTR/EV/DV stages), IP/patent strategy, and day-to-day engineering problem-solving across the whole team (Vignesh, Daniel Tan, Jack Dyer, Darrion Poon, Hisham Baharin, Pradeep Kumar, Ayman Khan, Benjamin Ang, and others). Benjamin Chay joined 2026-05-06 and becomes a recurring voice from that point on, mostly on process/standards, IP, and cross-cutting coordination rather than deep single-subsystem CAD debate (which shows up more in #s3-handlebar).
 
